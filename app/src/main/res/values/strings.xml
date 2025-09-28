@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Android UI Layout</string>
+    <string name="to">收件人</string>
+    <string name="subject">主题</string>
+    <string name="message">消息</string>
+    <string name="send">发送</string>
+</resources>
